@@ -21,9 +21,6 @@ ASP.NET Core 8, C#, server-rendered web application.
 
 I built the system as a university project: the applicant-facing pages, the appointment and status flows, and the interview scheduling across the three rounds.
 
-## A note on the code
-
-The source code belongs to the university and I am not permitted to publish it. This repository documents the system itself: the problem, the workflow, and the design. If you would like to discuss the implementation, I am glad to walk through it.
 
 ---
 
